@@ -2,6 +2,7 @@
   "name": "core-tutorial",
   "version": "0.0.0",
   "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "start": "nodemon app.js"
   },
