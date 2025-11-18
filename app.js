@@ -1,3 +1,4 @@
+/* Copyright © 2015-2025 Kuali, Inc. - All Rights Reserved */
 var express = require('express')
 var cookieParser = require('cookie-parser')
 var request = require('request-json')
